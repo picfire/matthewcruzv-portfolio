@@ -3,8 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Matthew Cruz | Portfolio</title>
-  <meta name="description" content="Matthew Cruz portfolio: software, electronics, and systems projects." />
+  <title>Matthew Cruz</title>
+  <meta name="description" content="Matthew Cruz is a backend developer and computer science student at Arizona State University. See his work experience and projects, including TradeWatch." />
+  <meta property="og:title" content="Matthew Cruz" />
+  <meta property="og:description" content="Backend developer and computer science student at Arizona State University." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://matthewcruz.org/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -56,9 +60,10 @@
       <section id="hero" class="panel hero glass reveal">
         <div class="win-chrome"><span class="win-chrome-title">ALTIMIT MINE OS // USER.EXE</span><div class="win-chrome-btns"><span></span><span></span><span></span></div></div>
         <div class="panel-body">
+        <h1 class="sr-only">Matthew Cruz</h1>
         <p class="eyebrow">SYSTEM ONLINE • Tempe, AZ</p>
         <div class="hero-ascii-row">
-          <pre class="ascii-name" aria-label="Matthew Cruz">`7MMM.     ,MMF'            mm     mm     `7MM                      
+          <pre class="ascii-name" aria-hidden="true">`7MMM.     ,MMF'            mm     mm     `7MM                      
   MMMb    dPMM              MM     MM       MM                      
   M YM   ,M MM   ,6"Yb.   mmMMmm mmMMmm     MMpMMMb.  .gP"Ya  `7MM  `7MM  `7MM
   M  Mb  M' MM  8)   MM     MM     MM       MM    MM ,M'   Yb   MM    MM    MM
@@ -76,10 +81,10 @@
         `"bmmmdPY .JMML.     `Mbod"YML.AMVMMM</pre>
           <div class="profile-photo" role="img" aria-label="Matthew Cruz profile photo"></div>
         </div>
-        <p class="lead">Software engineer with experience in AI quality, multilingual LLM evaluation, prompt validation, and systems operations.</p>
+        <p class="lead">Backend developer and computer science student at Arizona State University. Currently a software engineering intern at U-Haul through my capstone.</p>
         <div class="status-strip" aria-label="System status">
           <span>NODE: ACTIVE</span>
-          <span>DISCIPLINE: AI + SOFTWARE</span>
+          <span>DISCIPLINE: BACKEND + SYSTEMS</span>
           <span>MODE: SEEKING OPPORTUNITIES</span>
         </div>
         </div>
@@ -92,33 +97,70 @@
           <h2>Experience</h2>
           <span class="panel-line"></span>
         </div>
-        <p class="muted">Recent roles from LinkedIn.</p>
         <ol class="timeline">
           <li>
             <div class="dot"></div>
             <div>
-              <h3><span class="company-badge badge-alignerr" aria-hidden="true"><img class="company-logo" src="assets/logo-alignerr.jpg" alt="" loading="lazy" onerror="this.style.display='none'" /><span class="badge-fallback">A</span></span>Software Engineer</h3>
-              <p class="meta">Alignerr · Contract</p>
-              <p class="meta">Jan 2026 – Present · 4 mos</p>
-              <p>Multimodal AI quality specialist in multilingual LLM evaluation (Spanish/English) and automated code review.</p>
-              <p class="meta">Skill: Python</p>
+              <h3><span class="company-badge badge-uhaul" aria-hidden="true"><img class="company-logo" src="assets/logo-uhaul.png" alt="" loading="lazy" onerror="this.style.display='none'" /><span class="badge-fallback">U</span></span>SWE Intern (Capstone)</h3>
+              <p class="meta">U-Haul · Tempe, Arizona</p>
+              <p class="meta-date">Aug 2026 – Present</p>
+              <ul class="role-points role-points-first">
+                <li>Built a responsive frontend with C#, ASP.NET Core Blazor, JavaScript and CSS for an internal test-data workspace scoped for production deployment</li>
+                <li>Integrated Azure Key Vault to retrieve secrets at runtime, keeping credentials out of source control and config files</li>
+                <li>Created animated SVG branding with synchronized drawing, reduced-motion support and playback that carries across navigation</li>
+                <li>Validated responsive layouts, keyboard interactions and animation behavior through browser testing and .NET builds</li>
+                <li>Coordinate directly with U-Haul engineering leadership and the capstone team in weekly Scrum sprints</li>
+              </ul>
             </div>
           </li>
           <li>
             <div class="dot"></div>
             <div>
-              <h3><span class="company-badge badge-handshake" aria-hidden="true"><img class="company-logo" src="assets/logo-handshake.jpg" alt="" loading="lazy" onerror="this.style.display='none'" /><span class="badge-fallback">H</span></span>Data Specialist</h3>
-              <p class="meta">Handshake · Contract</p>
-              <p class="meta">Nov 2025 – Present · 6 mos</p>
-              <p>Performing semantic validation on human-generated prompts for vision-language tasks and grounding instruction quality against visual assets.</p>
+              <h3><span class="company-badge badge-mercor" aria-hidden="true"><img class="company-logo" src="assets/logo-mercor.png" alt="" loading="lazy" onerror="this.style.display='none'" /><span class="badge-fallback">M</span></span>AI Model Evaluator</h3>
+              <p class="meta">Mercor · Remote</p>
+              <p class="meta-date">Aug 2026 – Present</p>
+              <p>Human preference data for training large language models.</p>
+              <ul class="role-points">
+                <li>Rank batches of 6 to 8 model responses per prompt on a forced-distribution scale from 1 to 7</li>
+                <li>Write a justification for each flagged style problem, such as formulaic phrasing, hedging and passive constructions</li>
+              </ul>
             </div>
           </li>
           <li>
-            <div class="dot"></div>
+            <div class="dot dot-past"></div>
+            <div>
+              <h3><span class="company-badge badge-alignerr" aria-hidden="true"><img class="company-logo" src="assets/logo-alignerr.jpg" alt="" loading="lazy" onerror="this.style.display='none'" /><span class="badge-fallback">A</span></span>AI Technical Evaluator</h3>
+              <p class="meta">Alignerr · Contract</p>
+              <p class="meta-date">Dec 2025 – Nov 2026</p>
+              <p>Technical QA and code review on Python submissions for frontier model training data.</p>
+              <ul class="role-points">
+                <li>Reviewed Python code for correctness and style, running and debugging it locally to verify how it actually behaves</li>
+                <li>Evaluated multi-turn model responses for hallucination, atomicity and guideline adherence</li>
+                <li>Turned ambiguous product guidelines into scoring criteria other evaluators can apply consistently</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="dot dot-past"></div>
+            <div>
+              <h3><span class="company-badge badge-handshake" aria-hidden="true"><img class="company-logo" src="assets/logo-handshake.jpg" alt="" loading="lazy" onerror="this.style.display='none'" /><span class="badge-fallback">H</span></span>AI Project Reviewer, QA</h3>
+              <p class="meta">Handshake AI Fellowship · Contract</p>
+              <p class="meta-date">Nov 2025 – Oct 2026</p>
+              <p>Quality assurance on AI training data within a 5,000-member fellowship.</p>
+              <ul class="role-points">
+                <li>Reviewed submissions for quality and correctness, resolving rubric disputes and escalating edge cases</li>
+                <li>Coordinated with reviewers and project leads to keep evaluation standards consistent across projects</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="dot dot-past"></div>
             <div>
               <h3><span class="company-badge badge-amazon" aria-hidden="true"><img class="company-logo" src="assets/logo-amazon.png" alt="" loading="lazy" onerror="this.style.display='none'" /><span class="badge-fallback">a</span></span>Transportation Specialist</h3>
               <p class="meta">Amazon · Full-time</p>
-              <p class="meta">Dec 2024 – Feb 2025 · 3 mos</p>
+              <p class="meta-date">Dec 2024 – Feb 2025</p>
+              <p class="meta role-earlier">Warehouse Associate · Phoenix, Arizona</p>
+              <p class="meta-date">Feb 2024 – Dec 2024</p>
             </div>
           </li>
         </ol>
@@ -138,19 +180,19 @@
             <div>
               <h3><span class="company-badge badge-asu" aria-hidden="true"><img class="company-logo" src="assets/asu-logo.png" alt="" loading="lazy" onerror="this.style.display='none'" /><span class="badge-fallback">A</span></span>Ira A. Fulton Schools of Engineering at Arizona State University</h3>
               <p class="meta">Bachelor's degree, Computer Science</p>
-              <p class="meta">2023 – 2027</p>
+              <p class="meta-date">2023 – 2027</p>
               <p>Activities and societies: ColorStack</p>
               <p class="meta">Skills: Python · C++ · C · JavaScript · TypeScript · React · Next.js · HTML · CSS · PyQt6 · Tailwind CSS</p>
             </div>
           </li>
           <li>
-            <div class="dot"></div>
+            <div class="dot dot-past"></div>
             <div>
               <h3><span class="company-badge badge-ciee" aria-hidden="true"><img class="company-logo" src="assets/ciee-logo.jpg" alt="" loading="lazy" onerror="this.style.display='none'" /><span class="badge-fallback">C</span></span>CIEE Council on International Educational Exchange</h3>
               <p class="meta">Study Abroad in South Korea</p>
-              <p class="meta">Jan 2026 – Mar 2026</p>
+              <p class="meta-date">Jan 2026 – Mar 2026</p>
               <p>Took an Artificial Intelligence course covering search algorithms (DFS, A*, Minimax) modeled on UC Berkeley's CS 188 Introduction to Artificial Intelligence, including Pacman-style programming assignments. Applied concepts in a Flappy Bird AI project.</p>
-              <a class="project-link" style="display:inline-flex;margin-top:0.3rem;" href="https://github.com/picfire/flappybirdproject" target="_blank" rel="noreferrer">⌥ Flappy Bird AI — GitHub</a>
+              <a class="project-link" href="https://github.com/picfire/flappybirdproject" target="_blank" rel="noreferrer">⌥ Flappy Bird AI</a>
             </div>
           </li>
         </ol>
@@ -165,67 +207,76 @@
             <span class="panel-line"></span>
           </div>
           <div class="card-grid">
-            <div class="project-card">
-              <div class="project-card-header">
-                <div class="project-title-row">
-                  <img class="project-logo" src="assets/tradewatch_logo.png" alt="TradeWatch logo" loading="lazy" />
-                  <h3>TradeWatch</h3>
-                </div>
-                <a class="project-link" href="https://github.com/picfire/TradeWatch" target="_blank" rel="noreferrer" aria-label="TradeWatch on GitHub">⌥ GitHub</a>
-              </div>
-              <p>Locally-hosted desktop trading workstation built with PyQt6. Pulls real-time pricing and candlestick data via Yahoo Finance, runs 20+ technical indicators (RSI, MACD, Stochastic, Bollinger Bands, ATR) with candlestick pattern detection, and aggregates live news from multiple sources. AI-powered analysis via Claude or local Ollama with optional TradingView MCP and MiroFish offline integrations for multi-agent simulations.</p>
-              <div class="tag-row">
-                <span>Python</span>
-                <span>PyQt6</span>
-                <span>Yahoo Finance</span>
-                <span>Claude AI</span>
-                <span>TradingView MCP</span>
-                <span>MiroFish</span>
-                <span>Ollama</span>
-              </div>
-            </div>
-            <div class="project-card">
-              <div class="project-card-header">
-                <div class="project-title-row">
-                  <img class="project-logo" src="assets/impulsa-logo.jpg" alt="Impulsa logo" loading="lazy" />
-                  <h3>Impulsa</h3>
-                </div>
-                <div class="project-links-row">
-                  <a class="project-link" href="https://hack-asu.vercel.app/" target="_blank" rel="noreferrer" aria-label="Impulsa live site">⌥ Live</a>
-                  <a class="project-link" href="https://devpost.com/software/impulsa#updates" target="_blank" rel="noreferrer" aria-label="Impulsa on Devpost">⌥ Devpost</a>
-                  <a class="project-link" href="https://github.com/picfire/HackASU" target="_blank" rel="noreferrer" aria-label="Impulsa on GitHub">⌥ GitHub</a>
-                </div>
-              </div>
-              <p>Web platform supporting immigrants during their transition to a new country for work or university. Features an AI-powered chat assistant, guided learning modules, and a community forum to help users navigate visa processes, cultural adjustment, and local resources. Won the <strong>"Claude — Education &amp; Social Good"</strong> award at HackASU 2025.</p>
-              <div class="tag-row">
-                <span>React</span>
-                <span>TypeScript</span>
-                <span>Next.js</span>
-                <span>Tailwind CSS</span>
-                <span>Clerk</span>
-                <span>Claude AI</span>
-                <span>GPT</span>
-                <span>Vercel</span>
-              </div>
-            </div>
             <div class="project-card project-card-wide">
               <div class="project-card-header">
                 <div class="project-title-row">
-                  <img class="project-logo" src="assets/eduscaition-logo.png" alt="EduSCAItion logo" loading="lazy" />
+                  <picture>
+                    <source srcset="assets/tradewatch-logo.svg" media="(prefers-reduced-motion: reduce)" />
+                    <img class="project-mark" src="assets/tradewatch-logo-animated.svg" alt="" width="44" height="44" />
+                  </picture>
+                  <h3>TradeWatch</h3>
+                </div>
+                <div class="project-links-row">
+                  <a class="project-link" href="https://github.com/picfire/TradeWatch" target="_blank" rel="noreferrer" aria-label="TradeWatch GitHub">⌥ GitHub</a>
+                </div>
+              </div>
+              <a class="project-shot" href="https://github.com/picfire/TradeWatch" target="_blank" rel="noreferrer"><img src="assets/tradewatch-dashboard.webp" width="1800" height="1263" alt="TradeWatch dashboard showing Microsoft's live price, candlestick chart, technical signals and agent votes" loading="lazy" /></a>
+              <p>Stock research dashboard you run on your own computer. Search any US stock or ETF for its live price, charts, technical signals and news. Six AI agents then debate it, and an AI day trader checks what people are posting against today's chart. Code rejects any trade plan whose entry, stop and target don't add up.</p>
+              <p class="stack">C# · ASP.NET Core · SignalR · Python · FastAPI · DuckDB · React · TypeScript</p>
+            </div>
+            <div class="project-card">
+              <div class="project-card-header">
+                <div class="project-title-row">
+                  <img class="project-logo" src="assets/impulsa-logo.jpg" alt="" loading="lazy" />
+                  <h3>Impulsa</h3>
+                </div>
+                <div class="project-links-row">
+                  <a class="project-link" href="https://hack-asu.vercel.app/" target="_blank" rel="noreferrer" aria-label="Impulsa Live">⌥ Live</a>
+                  <a class="project-link" href="https://devpost.com/software/impulsa" target="_blank" rel="noreferrer" aria-label="Impulsa Devpost">⌥ Devpost</a>
+                  <a class="project-link" href="https://github.com/picfire/HackASU" target="_blank" rel="noreferrer" aria-label="Impulsa GitHub">⌥ GitHub</a>
+                </div>
+              </div>
+              <p>Web platform for people moving to a new country for work or university. It has an AI chat assistant, guided lessons and a community forum on visas, culture and local resources. Won the <strong>Claude: Education &amp; Social Good</strong> award at HackASU 2025.</p>
+              <p class="stack">Next.js · React · TypeScript · Tailwind CSS · Clerk · Claude · Vercel</p>
+            </div>
+            <div class="project-card">
+              <div class="project-card-header">
+                <div class="project-title-row">
+                  <img class="project-logo" src="assets/eduscaition-logo.png" alt="" loading="lazy" />
                   <h3>EduSCAItion</h3>
                 </div>
                 <div class="project-links-row">
-                  <a class="project-link" href="https://eduscaition.vercel.app/" target="_blank" rel="noreferrer" aria-label="EduSCAItion live site">⌥ Live</a>
-                  <a class="project-link" href="https://devpost.com/software/eduscaition" target="_blank" rel="noreferrer" aria-label="EduSCAItion on Devpost">⌥ Devpost</a>
-                  <a class="project-link" href="https://github.com/jesus-aguilar-pro/EduSCAItion" target="_blank" rel="noreferrer" aria-label="EduSCAItion on GitHub">⌥ GitHub</a>
+                  <a class="project-link" href="https://eduscaition.vercel.app/" target="_blank" rel="noreferrer" aria-label="EduSCAItion Live">⌥ Live</a>
+                  <a class="project-link" href="https://devpost.com/software/eduscaition" target="_blank" rel="noreferrer" aria-label="EduSCAItion Devpost">⌥ Devpost</a>
+                  <a class="project-link" href="https://github.com/jesus-aguilar-pro/EduSCAItion" target="_blank" rel="noreferrer" aria-label="EduSCAItion GitHub">⌥ GitHub</a>
                 </div>
               </div>
-              <p>K-12 teaching tool for coding concepts, inspired by Pokémon. Features "Monstercode," a battle-based game that teaches programming fundamentals — variables, data types, and logic — through interactive gameplay, paired with an AI chatbot for deeper concept exploration. Won <strong>"SoDA: K12 Computer Science Education"</strong> at InnovationHacks 2025.</p>
-              <div class="tag-row">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
+              <p>K-12 tool that teaches variables, data types and logic through Monstercode, a battle game inspired by Pokémon, with an AI chatbot for going deeper. Won <strong>SoDA: K12 Computer Science Education</strong> at InnovationHacks 2025.</p>
+              <p class="stack">JavaScript · HTML · CSS</p>
+            </div>
+            <div class="project-card">
+              <div class="project-card-header">
+                <div class="project-title-row">
+                  <h3>Ratchet &amp; Clank decompilation</h3>
+                </div>
+                <div class="project-links-row">
+                  <a class="project-link" href="https://github.com/picfire/RatchetAndClank-P2P" target="_blank" rel="noreferrer" aria-label="Ratchet &amp; Clank decompilation GitHub">⌥ GitHub</a>
+                </div>
               </div>
+              <p>Preserving Ratchet &amp; Clank (2002). The original game code is rebuilt as readable C, function by function, until it compiles to a binary identical to retail. Work in progress, with no game assets included. Fork of <a href="https://github.com/lombyte-project/Lombyte" target="_blank" rel="noreferrer">Lombyte</a>.</p>
+              <p class="stack">C · MIPS · PS2</p>
+            </div>
+            <div class="project-card">
+              <div class="project-card-header">
+                <div class="project-title-row">
+                  <h3>.hack//Versus Mali fix</h3>
+                </div>
+                <div class="project-links-row">
+                  <a class="project-link" href="https://github.com/picfire/dot-hack-versus-port-mali-fix" target="_blank" rel="noreferrer" aria-label=".hack//Versus Mali fix GitHub">⌥ GitHub</a>
+                </div>
+              </div>
+              <p>Fix for the native Android and Windows port of .hack//Versus (PS3). Arm Mali GPUs rendered the whole game magenta because their drivers can't read its textures, so I added a path that decodes them on the CPU. Fork of <a href="https://github.com/joseflores-dev/dot-hack-versus-port" target="_blank" rel="noreferrer">dot-hack-versus-port</a>.</p>
+              <p class="stack">C · Vulkan · ARM64</p>
             </div>
           </div>
         </div>
@@ -241,17 +292,20 @@
         <ul class="link-list">
           <li><a href="https://www.linkedin.com/in/matthewcruzv" target="_blank" rel="noreferrer">LinkedIn</a></li>
           <li><a href="https://github.com/picfire" target="_blank" rel="noreferrer">GitHub</a></li>
+          <li><a href="https://devpost.com/picfire" target="_blank" rel="noreferrer">Devpost</a></li>
+          <li><a href="https://www.boot.dev/u/picfire" target="_blank" rel="noreferrer">Boot.dev</a></li>
+          <li><a href="https://orcid.org/0009-0000-6033-8554" target="_blank" rel="noreferrer">ORCID</a></li>
         </ul>
 
         <div class="contact-block">
-          <p class="eyebrow">LEAVE A MESSAGE</p>
+          <h3 class="contact-title">Leave a message</h3>
           <form class="contact-form" id="contact-form" novalidate>
             <div class="contact-row">
-              <input class="contact-input" type="text" id="contact-name" name="name" placeholder="Name" autocomplete="name" required />
-              <input class="contact-input" type="email" id="contact-email" name="email" placeholder="Your email" autocomplete="email" required />
+              <input class="contact-input" type="text" id="contact-name" aria-label="Name" name="name" placeholder="Name" autocomplete="name" required />
+              <input class="contact-input" type="email" id="contact-email" aria-label="Your email" name="email" placeholder="Your email" autocomplete="email" required />
             </div>
-            <textarea class="contact-input contact-textarea" id="contact-message" name="message" placeholder="Message" rows="4" required></textarea>
-            <button class="contact-submit" type="submit">⌥ SEND MESSAGE</button>
+            <textarea class="contact-input contact-textarea" id="contact-message" aria-label="Message" name="message" placeholder="Message" rows="4" required></textarea>
+            <button class="contact-submit" type="submit">⌥ Write email</button>
           </form>
         </div>
         <footer class="site-footer">

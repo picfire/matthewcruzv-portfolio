@@ -58,7 +58,7 @@ const revealObserver = new IntersectionObserver(
       entry.target.classList.add('in');
     }
   },
-  { threshold: 0.2 }
+  { threshold: 0.05 }
 );
 
 for (const section of document.querySelectorAll('.reveal')) {
