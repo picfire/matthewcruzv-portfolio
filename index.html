@@ -16,49 +16,74 @@
   <link rel="icon" type="image/png"  href="assets/favicon.png" />
 </head>
 <body>
-  <div class="ambient-bg" aria-hidden="true">
-    <div class="bg-wash"></div>
-    <div class="bg-sweep bg-sweep-left"></div>
-    <div class="bg-sweep bg-sweep-right"></div>
-    <div class="bg-redline"></div>
-    <div class="bg-center-symbol">
-      <div class="sym-ring sym-ring-1"></div>
-      <div class="sym-ring sym-ring-2"></div>
-      <div class="sym-ring sym-ring-3"></div>
-      <div class="sym-bar sym-bar-1"></div>
-      <div class="sym-bar sym-bar-2"></div>
-      <div class="sym-core"></div>
+  <div class="scene" aria-hidden="true">
+    <div class="scene-stage">
+      <img class="layer layer-sweeps" src="assets/scene-sweeps.webp" alt="" width="2560" height="1600" />
+      <div class="layer layer-line">
+        <svg viewBox="0 0 2560 1600"><circle cx="2074.6" cy="3554.7" r="3001.9" /></svg>
+        <svg class="signal" viewBox="-460 -60 520 120">
+          <defs>
+            <linearGradient id="signal-fade"><stop offset="0" stop-color="#b3202e" stop-opacity="0"/><stop offset=".72" stop-color="#b3202e"/><stop offset="1" stop-color="#b3202e" stop-opacity="0"/></linearGradient>
+          </defs>
+          <g fill="none" stroke="url(#signal-fade)">
+            <path d="M-440 32.4A3001.9 3001.9 0 0 1 0 0" stroke-width="16" opacity=".1" />
+            <path d="M-440 32.4A3001.9 3001.9 0 0 1 0 0" stroke-width="9" opacity=".16" />
+            <path d="M-440 32.4A3001.9 3001.9 0 0 1 0 0" stroke-width="4.6" />
+          </g>
+        </svg>
+      </div>
+      <img class="layer layer-arch" src="assets/scene-arch.webp" alt="" width="2560" height="1600" />
+      <img class="layer layer-rings" src="assets/scene-rings.webp" alt="" width="2560" height="1600" />
     </div>
-    <div class="bg-mark">ALTIMIT MINE OS</div>
-    <div class="bg-scanlines"></div>
   </div>
 
-  <button class="dock-toggle glass" type="button" aria-label="Open section dock" aria-controls="section-dock" aria-expanded="false">◉</button>
-  <div class="dock-backdrop" aria-hidden="true"></div>
-
   <main class="layout">
-    <aside id="section-dock" class="dock" aria-label="Quick launch">
-      <button class="dock-item active" data-target="hero"       aria-label="Home">◎</button>
-      <button class="dock-item"        data-target="experience" aria-label="Experience">▦</button>
-      <button class="dock-item"        data-target="education"  aria-label="Education">⌬</button>
-      <button class="dock-item"        data-target="projects"   aria-label="Projects">◈</button>
-      <button class="dock-item"        data-target="links"      aria-label="Links">⟢</button>
-      <!-- orbital arc track — 5 items at θ=20°,50°,80°,110°,140° -->
-      <svg class="dock-arc-track" viewBox="0 0 80 100" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M 5,0 A 55,50 0 0 0 5,100" stroke="rgba(138,165,202,0.13)" stroke-width="1" stroke-dasharray="3 5" fill="none"/>
-        <path d="M 5,0 A 55,50 0 0 1 5,100" stroke="rgba(138,165,202,0.42)" stroke-width="1.5" fill="none"/>
-        <path d="M 5,0 A 55,50 0 0 1 5,100 A 50,46 0 0 0 5,4 Z" fill="rgba(138,165,202,0.05)"/>
-        <circle cx="23.8" cy="3.0"  r="2" fill="rgba(138,165,202,0.45)"/>
-        <circle cx="47.1" cy="17.9" r="2" fill="rgba(138,165,202,0.45)"/>
-        <circle cx="59.2" cy="41.3" r="2" fill="rgba(138,165,202,0.45)"/>
-        <circle cx="56.7" cy="67.1" r="2" fill="rgba(138,165,202,0.45)"/>
-        <circle cx="40.4" cy="88.3" r="2" fill="rgba(138,165,202,0.45)"/>
+    <nav class="channels" aria-label="Sections">
+      <svg class="orbit" viewBox="-400 -400 800 800" aria-hidden="true">
+        <circle r="380" class="orbit-line" />
+        <circle r="380" class="orbit-dots" pathLength="20" />
       </svg>
-    </aside>
+      <svg class="dial" viewBox="-80 -80 160 160" aria-hidden="true">
+        <defs>
+          <linearGradient id="dial-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#d9dbdd"/><stop offset="1" stop-color="#9ea2a6"/></linearGradient>
+          <radialGradient id="dial-glass" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#fbfdfd"/><stop offset=".6" stop-color="#d5e3e2"/><stop offset="1" stop-color="#a5bab9"/></radialGradient>
+        </defs>
+        <g fill="url(#dial-metal)" stroke="#8e9296" stroke-width=".75">
+          <rect x="-15" y="-74" width="30" height="148" rx="5" transform="rotate(45)" />
+          <rect x="-15" y="-74" width="30" height="148" rx="5" transform="rotate(-45)" />
+          <circle r="70" />
+        </g>
+        <circle r="54" fill="#85898d" />
+        <circle r="52" fill="url(#dial-glass)" />
+        <path d="M-5-58.5 0-66l5 7.5z" fill="#5fae2e" />
+      </svg>
+      <span class="dial-label" aria-hidden="true">Home</span>
+      <button class="channel" type="button" data-target="hero">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6"/></svg>
+        <span>Home</span>
+      </button>
+      <button class="channel" type="button" data-target="experience">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12.5" rx="2"/><path d="M8.5 7.5v-2A1.5 1.5 0 0 1 10 4h4a1.5 1.5 0 0 1 1.5 1.5v2M3 13h18"/></svg>
+        <span>Experience</span>
+      </button>
+      <button class="channel" type="button" data-target="education">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9.5 12 5l9.5 4.5L12 14zM6.5 11.5V16c1.5 1.5 3.5 2.2 5.5 2.2s4-.7 5.5-2.2v-4.5M21.5 9.5V15"/></svg>
+        <span>Education</span>
+      </button>
+      <button class="channel" type="button" data-target="projects">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18.5v-13h6L11 8h10v10.5zM10 11l-2 2 2 2M14 11l2 2-2 2"/></svg>
+        <span>Projects</span>
+      </button>
+      <button class="channel" type="button" data-target="links">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg>
+        <span>Links</span>
+      </button>
+    </nav>
 
     <div class="content-column">
-      <section id="hero" class="panel hero glass reveal">
-        <div class="win-chrome"><span class="win-chrome-title">ALTIMIT MINE OS // USER.EXE</span><div class="win-chrome-btns"><span></span><span></span><span></span></div></div>
+      <section id="hero" class="hero reveal">
+        <div class="user-card">
+        <div class="win-chrome"><span class="win-chrome-title">ALTIMIT MINE OS // USER.EXE</span><span class="win-chrome-lines" aria-hidden="true"></span></div>
         <div class="panel-body">
         <h1 class="sr-only">Matthew Cruz</h1>
         <p class="eyebrow">SYSTEM ONLINE • Tempe, AZ</p>
@@ -81,17 +106,18 @@
         `"bmmmdPY .JMML.     `Mbod"YML.AMVMMM</pre>
           <div class="profile-photo" role="img" aria-label="Matthew Cruz profile photo"></div>
         </div>
-        <p class="lead">Backend developer and computer science student at Arizona State University. Currently a software engineering intern at U-Haul through my capstone.</p>
+        <p class="lead">Backend developer and computer science student at Arizona State University. Currently a software engineering intern at U&#8209;Haul through my capstone.</p>
         <div class="status-strip" aria-label="System status">
           <span>NODE: ACTIVE</span>
           <span>DISCIPLINE: BACKEND + SYSTEMS</span>
           <span>MODE: SEEKING OPPORTUNITIES</span>
         </div>
         </div>
+        </div>
       </section>
 
-      <section id="experience" class="panel glass reveal">
-        <div class="win-chrome"><span class="win-chrome-title">ALTIMIT MINE OS // WORK_HISTORY.LOG</span><div class="win-chrome-btns"><span></span><span></span><span></span></div></div>
+      <section id="experience" class="panel reveal">
+        <div class="win-chrome"><span class="win-chrome-title">ALTIMIT MINE OS // WORK_HISTORY.LOG</span><span class="win-chrome-lines" aria-hidden="true"></span></div>
         <div class="panel-body">
         <div class="panel-header">
           <h2>Experience</h2>
@@ -167,8 +193,8 @@
         </div>
       </section>
 
-      <section id="education" class="panel glass reveal">
-        <div class="win-chrome"><span class="win-chrome-title">ALTIMIT MINE OS // ACADEMIC_RECORDS.LOG</span><div class="win-chrome-btns"><span></span><span></span><span></span></div></div>
+      <section id="education" class="panel reveal">
+        <div class="win-chrome"><span class="win-chrome-title">ALTIMIT MINE OS // ACADEMIC_RECORDS.LOG</span><span class="win-chrome-lines" aria-hidden="true"></span></div>
         <div class="panel-body">
         <div class="panel-header">
           <h2>Education</h2>
@@ -191,16 +217,16 @@
               <h3><span class="company-badge badge-ciee" aria-hidden="true"><img class="company-logo" src="assets/ciee-logo.jpg" alt="" loading="lazy" onerror="this.style.display='none'" /><span class="badge-fallback">C</span></span>CIEE Council on International Educational Exchange</h3>
               <p class="meta">Study Abroad in South Korea</p>
               <p class="meta-date">Jan 2026 – Mar 2026</p>
-              <p>Took an Artificial Intelligence course covering search algorithms (DFS, A*, Minimax) modeled on UC Berkeley's CS 188 Introduction to Artificial Intelligence, including Pacman-style programming assignments. Applied concepts in a Flappy Bird AI project.</p>
-              <a class="project-link" href="https://github.com/picfire/flappybirdproject" target="_blank" rel="noreferrer">⌥ Flappy Bird AI</a>
+              <p>Took an Artificial Intelligence course covering search algorithms (DFS, A*, Minimax) modeled on UC Berkeley's CS 188 Introduction to Artificial Intelligence, including Pacman-style programming assignments.</p>
+              <a class="project-link" href="https://github.com/picfire/flappybirdproject" target="_blank" rel="noreferrer">⌥ Flappy Bird in Python</a>
             </div>
           </li>
         </ol>
         </div>
       </section>
 
-      <section id="projects" class="panel glass reveal">
-        <div class="win-chrome"><span class="win-chrome-title">ALTIMIT MINE OS // PROJECTS.DIR</span><div class="win-chrome-btns"><span></span><span></span><span></span></div></div>
+      <section id="projects" class="panel reveal">
+        <div class="win-chrome"><span class="win-chrome-title">ALTIMIT MINE OS // PROJECTS.DIR</span><span class="win-chrome-lines" aria-hidden="true"></span></div>
         <div class="panel-body">
           <div class="panel-header">
             <h2>Projects</h2>
@@ -282,8 +308,8 @@
         </div>
       </section>
 
-      <section id="links" class="panel glass reveal">
-        <div class="win-chrome"><span class="win-chrome-title">ALTIMIT MINE OS // NETWORK_LINKS.SYS</span><div class="win-chrome-btns"><span></span><span></span><span></span></div></div>
+      <section id="links" class="panel reveal">
+        <div class="win-chrome"><span class="win-chrome-title">ALTIMIT MINE OS // NETWORK_LINKS.SYS</span><span class="win-chrome-lines" aria-hidden="true"></span></div>
         <div class="panel-body">
         <div class="panel-header">
           <h2>Links</h2>
@@ -317,7 +343,8 @@
     </div>
   </main>
 
-  <script src="waves.js"></script>
+  <p class="status-bar" aria-hidden="true"><span class="status-arrow"></span><span id="status-text">Home</span></p>
+
   <script src="script.js"></script>
 </body>
 </html>
